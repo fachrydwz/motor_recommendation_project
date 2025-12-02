@@ -1,0 +1,31 @@
+Kebutuhan,Budget,Jarak_Tempuh,Transmisi,Tinggi_Badan,Muatan_Sering,Rekomendasi_Motor
+Harian,Low,Pendek,Matic,150-165,Jarang,Honda Beat
+Harian,Low,Pendek,Matic,165-180,Jarang,Yamaha Mio
+Harian,Medium,Sedang,Matic,160-175,Sering,Honda Vario 150
+Harian,Medium,Sedang,Matic,170-185,Sering,Yamaha Aerox
+Harian,High,Jauh,Manual,165-185,Sering,Honda Supra GTR
+Kerja,Medium,Jauh,Manual,165-185,Sering,Honda Revo
+Kerja,Low,Pendek,Matic,150-165,Jarang,Honda Beat
+Kerja,Medium,Sedang,Matic,160-175,Sering,Suzuki Nex II
+Kerja,Medium,Jauh,Manual,170-185,Sering,Yamaha Jupiter Z
+Kerja,High,Jauh,Manual,165-185,Sering,Honda CB150
+Ojek,Medium,Jauh,Matic,160-175,Sering,Honda Vario 160
+Ojek,Medium,Jauh,Manual,170-185,Sering,Honda Supra GTR
+Ojek,High,Jauh,Matic,160-180,Sering,Yamaha NMAX
+Ojek,High,Jauh,Manual,170-190,Sering,Yamaha MX King
+Ojek,High,Jauh,Matic,165-185,Sering,Honda PCX
+Touring,High,Jauh,Manual,170-190,Sering,Honda CB150R
+Touring,High,Jauh,Manual,170-200,Sering,Yamaha MT-15
+Touring,Medium,Sedang,Manual,165-185,Sering,Honda Verza
+Touring,Medium,Jauh,Matic,165-185,Sering,Yamaha Aerox Connected
+Touring,High,Jauh,Manual,175-200,Sering,Kawasaki W175
+Belajar,Low,Pendek,Matic,145-160,Jarang,Honda Beat
+Belajar,Low,Pendek,Manual,150-165,Jarang,Honda Revo
+Belajar,Medium,Sedang,Matic,155-170,Jarang,Suzuki Nex II
+Belajar,Medium,Pendek,Manual,160-175,Jarang,Yamaha Vega
+Belajar,Medium,Sedang,Matic,160-175,Jarang,Honda Scoopy
+Keluarga,Medium,Sedang,Matic,160-175,Sering,Honda Vario 125
+Keluarga,High,Jauh,Matic,165-185,Sering,Yamaha NMAX
+Keluarga,Medium,Pendek,Matic,150-165,Jarang,Honda Beat Street
+Keluarga,High,Sedang,Matic,160-180,Sering,Honda PCX
+Keluarga,Medium,Sedang,Manual,165-185,Sering,Honda Supra X
