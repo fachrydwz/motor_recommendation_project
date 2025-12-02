@@ -8,7 +8,7 @@ import joblib
 import os
 
 st.set_page_config(page_title="CBR Rekomendasi Motor", layout="wide")
-st.title("🔎 Sistem Rekomendasi Motor — Case-Based Reasoning (CBR)")
+st.title("🔎 Sistem Rekomendasi Motor — Case-Based Reasoning (CBR) F R Y")
 st.write("Masukkan preferensi kamu, sistem akan mencari kasus serupa di database dan merekomendasikan motor.")
 
 # Load dataset
@@ -99,4 +99,5 @@ if st.button("Download rekomendasi TopK sebagai CSV"):
     topk_df.to_csv(out_path, index=False)
     with open(out_path, "rb") as f:
         st.download_button("Klik untuk download CSV TopK", data=f, file_name=out_path, mime="text/csv")
+
 
